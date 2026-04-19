@@ -5,11 +5,11 @@
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/V-Sekai-fire/multiplayer-fabric-desync/releases/download/v0.0.0/multiplayer-fabric-desync_Windows_amd64.zip",
+      "url": "https://github.com/V-Sekai-fire/multiplayer-fabric-desync/releases/download/v0.0.0/multiplayer-fabric-desync_0.0.0_Windows_amd64.zip",
       "hash": "0000000000000000000000000000000000000000000000000000000000000000"
     },
     "arm64": {
-      "url": "https://github.com/V-Sekai-fire/multiplayer-fabric-desync/releases/download/v0.0.0/multiplayer-fabric-desync_Windows_arm64.zip",
+      "url": "https://github.com/V-Sekai-fire/multiplayer-fabric-desync/releases/download/v0.0.0/multiplayer-fabric-desync_0.0.0_Windows_arm64.zip",
       "hash": "0000000000000000000000000000000000000000000000000000000000000000"
     }
   },
@@ -20,17 +20,17 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/V-Sekai-fire/multiplayer-fabric-desync/releases/download/v$version/multiplayer-fabric-desync_Windows_amd64.zip",
+        "url": "https://github.com/V-Sekai-fire/multiplayer-fabric-desync/releases/download/v$version/multiplayer-fabric-desync_$version_Windows_amd64.zip",
         "hash": {
           "url": "https://github.com/V-Sekai-fire/multiplayer-fabric-desync/releases/download/v$version/checksums.txt",
-          "regex": "([a-f0-9]{64})\\s+multiplayer-fabric-desync_Windows_amd64.zip"
+          "regex": "([a-f0-9]{64})\\s+multiplayer-fabric-desync_$version_Windows_amd64.zip"
         }
       },
       "arm64": {
-        "url": "https://github.com/V-Sekai-fire/multiplayer-fabric-desync/releases/download/v$version/multiplayer-fabric-desync_Windows_arm64.zip",
+        "url": "https://github.com/V-Sekai-fire/multiplayer-fabric-desync/releases/download/v$version/multiplayer-fabric-desync_$version_Windows_arm64.zip",
         "hash": {
           "url": "https://github.com/V-Sekai-fire/multiplayer-fabric-desync/releases/download/v$version/checksums.txt",
-          "regex": "([a-f0-9]{64})\\s+multiplayer-fabric-desync_Windows_arm64.zip"
+          "regex": "([a-f0-9]{64})\\s+multiplayer-fabric-desync_$version_Windows_arm64.zip"
         }
       }
     }
