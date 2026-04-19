@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON manifests
+        shell: pwsh
+        run: |
+          Get-ChildItem bucket/*.json | ForEach-Object {
+            $content = Get-Content $_.FullName -Raw
+            try {
+              $null = $content | ConvertFrom-Json
+              Write-Host "OK: $($_.Name)"
+            } catch {
+              Write-Error "Invalid JSON: $($_.Name) - $_"
+              exit 1
+            }
+          }
+      - name: Install Scoop
+        shell: pwsh
+        run: |
+          Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+          Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
+      - name: Lint manifests with Scoop checkup
+        shell: pwsh
+        run: |
+          scoop bucket add test "$(Get-Location)"
+          Get-ChildItem bucket/*.json | ForEach-Object {
+            $name = $_.BaseName
+            Write-Host "Checking $name..."
+            scoop info "test/$name"
+          }
