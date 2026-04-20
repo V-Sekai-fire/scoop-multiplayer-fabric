@@ -32,7 +32,7 @@ Scoop itself — contributions are manifest edits and version bumps.
 3. Remove any `pre_install` workarounds that were version-specific.
 4. Run `scoop install bucket/<name>.json` to confirm install and
    uninstall cleanly.
-5. Commit as `bucket(<name>): bump to <version>`.
+5. Commit as `Bump <name> to <version>`.
 
 ## Design notes
 
