@@ -1,0 +1,22 @@
+{
+  "version": "0.1.0",
+  "description": "ArtifactsMMO automated game agent with HTN planning",
+  "homepage": "https://github.com/V-Sekai-fire/multiplayer-fabric-artifacts-mmog",
+  "license": "MIT",
+  "depends": ["main/erlang"],
+  "url": "https://github.com/V-Sekai-fire/multiplayer-fabric-artifacts-mmog/releases/download/v0.1.0/artifacts-mmog-windows.zip",
+  "hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "bin": [
+    ["artifacts_mmog.bat", "artifacts_mmog"]
+  ],
+  "checkver": {
+    "github": "https://github.com/V-Sekai-fire/multiplayer-fabric-artifacts-mmog"
+  },
+  "autoupdate": {
+    "url": "https://github.com/V-Sekai-fire/multiplayer-fabric-artifacts-mmog/releases/download/v$version/artifacts-mmog-windows.zip",
+    "hash": {
+      "url": "https://github.com/V-Sekai-fire/multiplayer-fabric-artifacts-mmog/releases/download/v$version/artifacts-mmog-windows.sha256",
+      "regex": "([a-f0-9]{64})\\s+artifacts-mmog-windows.zip"
+    }
+  }
+}
